@@ -2,7 +2,7 @@
   "slug": "token-lore",
   "name": "Token Lore",
   "kind": "token",
-  "description": "Create versioned lore cards that communities can attach to a mint.",
+  "description": "Static browser tool that turns key: value lines about a token (name, symbol, supply, decimals) into a SHA-256 hashed JSON record with a byte meter against Solana's 4,096-byte v1 limit. Despite the name it has no lore field, keeps no versions and attaches nothing to a mint.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

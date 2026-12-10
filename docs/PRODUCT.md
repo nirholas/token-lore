@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Create versioned lore cards that communities can attach to a mint.
+Turn `key: value` lines about a token (name, symbol, supply, decimals, fixedSupply) into a hashed JSON record and show how it sizes against the 4,096-byte Solana transaction v1 limit. It has no lore or version field and attaches nothing to a mint.
 
 ## User flow
 
